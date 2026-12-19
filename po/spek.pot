@@ -58,6 +58,12 @@ msgid_plural "%d channels"
 msgstr[0] ""
 msgstr[1] ""
 
+#. TRANSLATORS: first %d is the current channel, second %d is the total number.
+#: ../src/spek-pipeline.cc:207
+#, c-format
+msgid "channel %d / %d"
+msgstr ""
+
 #: ../src/spek-pipeline.cc:234
 msgid "Cannot open input file"
 msgstr ""
