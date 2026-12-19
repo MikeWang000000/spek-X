@@ -204,7 +204,7 @@ std::string spek_pipeline_desc(const struct spek_pipeline *pipeline)
         items.push_back(std::string(
             wxString::Format(
                 // TRANSLATORS: first %d is the current channel, second %d is the total number.
-                "channel %d / %d", pipeline->channel + 1, pipeline->file->get_channels()
+                _("channel %d / %d"), pipeline->channel + 1, pipeline->file->get_channels()
             ).utf8_str()
         ));
     }

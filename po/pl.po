@@ -63,6 +63,12 @@ msgstr[1] "%d kanały"
 msgstr[2] "%d kanałów"
 msgstr[3] "%d kanałów"
 
+#. TRANSLATORS: first %d is the current channel, second %d is the total number.
+#: ../src/spek-pipeline.cc:207
+#, c-format
+msgid "channel %d / %d"
+msgstr "kanał %d / %d"
+
 #: ../src/spek-pipeline.cc:234
 msgid "Cannot open input file"
 msgstr "Nie można otworzyć pliku wejściowego"
@@ -122,6 +128,14 @@ msgstr "Język:"
 #: ../src/spek-preferences-dialog.cc:104
 msgid "Check for &updates"
 msgstr "Sprawdź akt&ualizacje"
+
+#: ../src/spek-preferences-dialog.cc:99
+msgid "Show &filename only"
+msgstr "Pokaż tylko &nazwę pliku"
+
+#: ../src/spek-preferences-dialog.cc:105
+msgid "Show detailed &description"
+msgstr "Pokaż szczegółowy &opis"
 
 #: ../src/spek-spectrogram.cc:191
 #, c-format
